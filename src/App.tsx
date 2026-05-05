@@ -1,7 +1,6 @@
 "use client";
-import React, { useState, useEffect, useRef } from 'react';
+import { useState, useEffect } from 'react';
 import {
-  Navigation,
   ChevronRight,
   Star,
   MapPin,
@@ -12,8 +11,7 @@ import {
   ShieldCheck,
   Menu,
   X,
-  ArrowRight,
-  User
+  ArrowRight
 } from 'lucide-react';
 
 // --- Assets & Mock Data ---
